@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avenic — AI Workflow Automation</title>
+    <!-- Google Fonts Inter untuk kesan minimalis modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem;
+        }
+        header, footer {
+            width: 100%;
+            max-width: 900px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.875rem;
+            color: #888888;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #ffffff;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+        }
+        /* Ikon huruf A geometris dengan alur kerja */
+        .logo-icon {
+            width: 28px;
+            height: 28px;
+            border: 1.5px solid #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+            position: relative;
+        }
+        .logo-icon::after {
+            content: '';
+            position: absolute;
+            bottom: 4px;
+            width: 12px;
+            height: 1.5px;
+            background-color: #ffffff;
+        }
+        main {
+            text-align: center;
+            max-width: 600px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: #111111;
+            border: 1px solid #222222;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            color: #a1a1aa;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 500;
+            letter-spacing: -0.04em;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+        p {
+            color: #888888;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+        .cta-form {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        input[type="email"] {
+            background-color: #09090b;
+            border: 1px solid #27272a;
+            color: #ffffff;
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            flex: 1;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        input[type="email"]:focus {
+            border-color: #52525b;
+        }
+        button {
+            background-color: #ffffff;
+            color: #000000;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-icon">A</div>
+            <span>Avenic</span>
+        </div>
+        <div>avenic.online</div>
+    </header>
+
+    <main>
+        <div class="badge">Segera Hadir</div>
+        <h1>Automasi tanpa batas, hemat tanpa kompromi.</h1>
+        <p>1-Prompt-to-Script AI Workflow Automation. Ubah perintah bahasa manusiaku menjadi eksekusi kode terstruktur yang cepat dan efisien.</p>
+        
+        <form class="cta-form" onsubmit="event.preventDefault(); alert('Terima kasih! Kami akan memberi tahu Anda saat Avenic diluncurkan.');">
+            <input type="email" placeholder="Masukkan email kamu..." required>
+            <button type="submit">Gabung Waitlist</button>
+        </form>
+    </main>
+
+    <footer>
+        <div>&copy; 2026 Avenic. All rights reserved.</div>
+        <div>Minimalist AI Infrastructure</div>
+    </footer>
+
+</body>
+</html>
